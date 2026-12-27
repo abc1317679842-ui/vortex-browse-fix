@@ -1,0 +1,6 @@
+{
+  "name": "Vortex Browse Fix · 模组浏览修复",
+  "version": "1.0.0",
+  "author": "Local",
+  "description": "仅适用于 Vortex 2.12.0。启动时自动补同步模组浏览开关。仍显示即将推出时，点击浏览页上方的模组标签可重试。无需配置。"
+}
