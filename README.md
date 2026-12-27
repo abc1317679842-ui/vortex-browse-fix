@@ -1,6 +1,6 @@
 # Vortex Browse Fix
 
-[中文说明](#中文说明) · [English](#english) · [纯英文单文件](README.en.md)
+[中文说明](#中文说明) · [English](#english)
 
 > 仅适用于 **Vortex 2.12.0** 的独立小扩展：修复浏览模组页（Browse → Mods）偶尔显示「Mod browsing is coming soon」、或点 Browse 直接落到合集页（Collections）的问题。
 
