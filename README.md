@@ -62,17 +62,19 @@ Vortex 2.12.0 的主进程有时在界面注册监听之前就把功能开关（
 
 ### 安装
 
-1. 下载 [Releases](../../releases) 里的 `vortex-browse-fix-1.0.0.zip`（保持压缩包，不要解压；不要用 Mod Manager Download 当普通模组安装）。
+按 Vortex 正常安装扩展的方式装就行：
 
-2. 打开 Vortex → Extensions（扩展）页，把 ZIP 拖进去，或选「安装」选中它。
+1. 在 [Releases](../../releases) 下载 `vortex-browse-fix-1.0.0.zip`（保持压缩包，不要解压；不要用「管理器下载（Mod Manager Download）」当普通模组安装）。
 
-3. 重启 Vortex，无需任何配置。
+2. 打开 Vortex →「首页（Home）」→「扩展（Extensions）」页，把 ZIP 拖进「拖入文件（Drop File(s)）」区域，或点「安装（Install）」选中它。
 
-4. 如果 Mods 标签还显示「coming soon」，点一下 Mods 标签重试。
+3. 按提示重启 Vortex，无需任何配置。
+
+4. 如果「模组（Mods）」标签还显示「即将推出（coming soon）」，点一下「模组（Mods）」标签重试。
 
 ### 卸载
 
-在 Extensions 页移除 `Vortex Browse Fix · 模组浏览修复`，重启 Vortex。
+在「扩展（Extensions）」页移除 `Vortex Browse Fix · 模组浏览修复`，重启 Vortex。
 
 ### 验证记录
 
