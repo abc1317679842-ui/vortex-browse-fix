@@ -62,7 +62,7 @@ Vortex 2.12.0 的主进程有时在界面注册监听之前就把功能开关（
 
 ### 安装
 
-1. 下载 [Releases](../../releases) 里的 `vortex-browse-fix-1.0.0.zip`。
+1. 下载 [Releases](../../releases) 里的 `vortex-browse-fix-1.0.0.zip`（保持压缩包，不要解压；不要用 Mod Manager Download 当普通模组安装）。
 
 2. 打开 Vortex → Extensions（扩展）页，把 ZIP 拖进去，或选「安装」选中它。
 
@@ -150,7 +150,7 @@ In Vortex 2.12.0, the main process can push the feature flags before the rendere
 
 ### Install
 
-1. Download `vortex-browse-fix-1.0.0.zip` from [Releases](../../releases).
+1. Download `vortex-browse-fix-1.0.0.zip` from [Releases](../../releases) (keep it zipped; do not extract, and do not use Mod Manager Download to install it as a regular mod).
 
 2. Open Vortex -> Extensions, drag the ZIP onto the page (or click Install and pick it).
 
