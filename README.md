@@ -152,17 +152,19 @@ In Vortex 2.12.0, the main process can push the feature flags before the rendere
 
 ### Install
 
+Install it like any other Vortex extension:
+
 1. Download `vortex-browse-fix-1.0.0.zip` from [Releases](../../releases) (keep it zipped; do not extract, and do not use Mod Manager Download to install it as a regular mod).
 
-2. Open Vortex -> Extensions, drag the ZIP onto the page (or click Install and pick it).
+2. Open Vortex -> Home -> Extensions, drag the ZIP into the Drop File(s) area (or click Install and pick it).
 
-3. Restart Vortex. No configuration needed.
+3. Restart Vortex when prompted. No configuration needed.
 
 4. If the Mods tab still says "coming soon", click the Mods tab once to retry.
 
 ### Uninstall
 
-Remove `Vortex Browse Fix · 模组浏览修复` on the Extensions page and restart Vortex.
+Remove `Vortex Browse Fix · 模组浏览修复` on the Home -> Extensions page and restart Vortex.
 
 ### Test record
 
